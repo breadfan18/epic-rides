@@ -211,3 +211,5 @@ export const TOUR_CONFIRMED_IMG =
   "https://firebasestorage.googleapis.com/v0/b/epic-rides-aa67e.appspot.com/o/images%2Fconfirmed_tour.png?alt=media&token=6e281ff6-911c-4a05-8f3b-c54b799b8f01";
 export const TOUR_WIP_IMG =
   "https://firebasestorage.googleapis.com/v0/b/epic-rides-aa67e.appspot.com/o/images%2Fwork-in-progress.png?alt=media&token=18728be3-52ef-47bf-80f2-e37e510f89c5";
+
+const FOO = "test";
